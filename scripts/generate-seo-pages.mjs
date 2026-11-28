@@ -1408,7 +1408,6 @@ for (const config of pageConfigs) {
 const urls = [
   { loc: `${SITE}/`, priority: "1.0" },
   { loc: `${SITE}/presentes-canaa.html`, priority: "0.95" },
-  { loc: `${SITE}/presentes-canaa-dos-carajas/`, priority: "0.9" },
   { loc: `${SITE}/buques-canaa-dos-carajas/`, priority: "0.85" },
   { loc: `${SITE}/cestas-de-presente-canaa/`, priority: "0.85" },
   { loc: `${SITE}/cesta-de-aniversario-canaa/`, priority: "0.86" },
