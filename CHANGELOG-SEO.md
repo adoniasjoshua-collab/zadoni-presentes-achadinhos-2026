@@ -514,3 +514,9 @@ Aprovados pelo dono: S4, S6 (parcial) e S8. Adiados para depois de 07/12/2026: S
 | 01/12/2026 | PROD-DEZ-05 · `<lastmod>` 2026-12-01 em Natal e Chocolates e este registro | sitemap.xml, CHANGELOG-SEO.md | Recrawl das páginas alteradas | Relatório de Sitemaps sem erro | 07/12/2026 |
 
 Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Coração de Café da Manhã R$ 159 (1º card do café, é o S1), Cesta de Aniversário com Flores, Ursinho e Chocolates R$ 350, Cesta de Aniversário com Bolo Rosa e Garrafa R$ 420, Kit Revelação de Bebê a partir de R$ 189 (cestas), Buquê de Rosas na Sacola com Visor R$ 129 (artificial), Rosa Vermelha Natural no Cone com Laço Dourado R$ 57 e Rosa Única no Papel Jornal com Eucalipto R$ 49 (artificial).
+
+### 01/12/2026 · Capa de compartilhamento da inicial com os 3 produtos principais (aprovada pelo dono)
+
+| Data | Item | Página | Hipótese | Métrica | Avaliar em |
+|---|---|---|---|---|---|
+| 01/12/2026 | Capa (og:image) trocada no mesmo arquivo `og-home-presentes-1200x630.jpg`: painel da marca com "Floricultura e Presentes" + 3 fotos reais lado a lado (Cesta de Café da Manhã com Flores e Chocolates, Cesta de Aniversário com Girassóis, Ursinho e Balão, Buquê de rosas naturais), com o nome de cada linha e "Embalagem de presente inclusa · Peça pelo WhatsApp". `?v=20261201` em og:image e twitter:image; og/twitter:image:alt descrevem a capa nova. Title, meta description, H1 e og:description sem mudança | / | Quem recebe o link no WhatsApp vê primeiro as duas cestas (as que mais dão lucro) na miniatura quadrada, sem perder a flor, que traz a busca | Cliques do link da inicial vindos de WhatsApp/Instagram (GA4, origem) e `whatsapp_click` da inicial | 10/12/2026 |
