@@ -18,15 +18,18 @@ assert.ok(seoGenerator.includes('${prefix}links/'), "Acesso nos rodapés das pá
 assert.ok(achadinhosGenerator.includes('${prefix}links/'), "Acesso nos rodapés dos Achadinhos ausente");
 assert.equal((html.match(/<h1\b/g) || []).length, 1, "A linkpage deve ter um único H1");
 // 17/11/2026: ordem pedida pelo dono (aniversário, café, buquês naturais), foto em cada atalho e WhatsApp fixo no rodapé.
-const order = ["cestas_aniversario", "cesta_cafe", "buques_naturais"].map((id) => html.indexOf(`data-bio-link="${id}"`));
-assert.ok(order.every((i) => i > 0) && order[0] < order[1] && order[1] < order[2], "Ordem dos mais pedidos: aniversário, café, buquês naturais");
-assert.ok(html.indexOf('data-bio-link="buques_naturais"') < html.indexOf('data-bio-link="presentes_natal"'), "Os 3 mais pedidos vêm antes da lista");
+// 30/11/2026 (S4, dezembro): destaque Presentes de Natal › aniversário › café › cestas para empresas (WhatsApp "EMPRESA:") › buquês › demais.
+// Em 26/12/2026 a ordem volta ao destaque de aniversário (aniversário › café › buquês), por decisão do dono.
+const order = ["presentes_natal", "cestas_aniversario", "cesta_cafe", "cestas_empresas", "buques_naturais", "flores_buques"].map((id) => html.indexOf(`data-bio-link="${id}"`));
+assert.ok(order.every((i) => i > 0) && order.every((i, n) => n === 0 || order[n - 1] < i), "Ordem de dezembro: Natal, aniversário, café, empresas, buquês, demais");
+assert.match(html, /<a class="row-link" href="https:\/\/wa\.me\/5594992993138\?text=EMPRESA%3A[^"]*"[^>]*data-bio-link="cestas_empresas"/, 'Cestas para empresas: WhatsApp com mensagem começando por "EMPRESA:"');
 assert.match(html, /<div class="whatsapp-dock">\s*<a class="whatsapp-button" href="https:\/\/wa\.me\/5594992993138[^"]*"[^>]*data-bio-link="whatsapp_principal"/, "WhatsApp principal fixo no rodapé");
 assert.ok(css.includes(".whatsapp-dock") && /\.whatsapp-dock \{[^}]*position: fixed/.test(css), "Barra do WhatsApp deve ser fixa");
 for (const [, tag] of html.matchAll(/(<a [^>]*data-bio-group="(?:destaque|local)"[^>]*>[\s\S]*?<\/a>)/g)) {
-  assert.match(tag, /<img [^>]*src="\.\.\/assets\/optimized\/links\/links-[a-z-]+-\d+\.webp"[^>]*width="\d+" height="\d+"/, `Atalho sem foto otimizada: ${tag.slice(0, 90)}`);
+  // Dezembro: o destaque de Natal usa o banner que já existe na página de Natal (WebP 640/1024).
+  assert.match(tag, /<img [^>]*src="\.\.\/assets\/(?:optimized\/links\/links-[a-z-]+|img\/natal\/banner-natal-2026-zadoni)-\d+\.webp"[^>]*width="\d+" height="\d+"/, `Atalho sem foto otimizada: ${tag.slice(0, 90)}`);
 }
-assert.equal((html.match(/fetchpriority="high"/g) || []).length, 2, "Só a foto do café (img e preload) carrega com prioridade");
+assert.equal((html.match(/fetchpriority="high"/g) || []).length, 2, "Só a foto do destaque (img e preload) carrega com prioridade");
 assert.ok(!html.includes("R$"), "A página de links não mostra preços (decisão do dono em 17/11/2026)");
 assert.ok(!html.includes("todo o Brasil"), "Texto nacional removido da página de links");
 assert.ok(html.includes('../buques-canaa-dos-carajas/'), "Atalho direto para Buquês ausente");
@@ -35,7 +38,7 @@ assert.ok(html.includes('../cesta-de-aniversario-canaa/'), "Atalho direto para c
 assert.ok(html.includes('../floricultura-canaa-dos-carajas/'), "Atalho direto para Floricultura ausente");
 assert.ok(html.includes('../monte-sua-cesta/'), "Atalho direto para Monte sua cesta ausente");
 assert.ok(html.includes('../presentes-canaa.html'), "Atalho para o catálogo completo ausente");
-assert.match(html, /<a class="pick-hero[^"]*" href="\.\.\/cesta-de-aniversario-canaa\/"[\s\S]*?class="pick-badge">/, "Cesta de aniversário deve ser o cartão em destaque");
+assert.match(html, /<a class="pick-hero[^"]*" href="\.\.\/presentes-de-natal-canaa-dos-carajas\/"[\s\S]*?class="pick-badge">/, "Presentes de Natal deve ser o cartão em destaque (dezembro; aniversário volta em 26/12)");
 // F3-C2: bio só com Zadoni — sem Achadinhos; Natal e namorada como atalhos locais.
 // 20/11/2026 (INS-H5): pastel pausado, atalho removido por decisão do dono.
 assert.ok(!html.includes("achadinhos/"), "A linkpage não deve apontar para os Achadinhos");
