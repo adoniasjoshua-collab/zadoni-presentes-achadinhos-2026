@@ -500,3 +500,17 @@ Aprovados pelo dono: S4, S6 (parcial) e S8. Adiados para depois de 07/12/2026: S
 | 30/11/2026 | SEO S8 · `<lastmod>` 2026-11-30 só na página de Natal (a única do sitemap alterada nesta rodada; o /links não está no sitemap) e este registro | sitemap.xml, CHANGELOG-SEO.md | Recrawl da página alterada | Relatório de Sitemaps sem erro | 07/12/2026 |
 
 **Agenda:** em **26/12/2026** o /links volta ao destaque de aniversário (Cesta de aniversário em destaque › café › buquês naturais, a ordem de 17/11), e o `validate-linkpage.mjs` volta à regra de 17/11. O atalho "Cestas para empresas" sai ou desce, conforme decisão do dono.
+
+### 01/12/2026 · Produtos novos de dezembro (fotos de "NOVOS PRODUTOS 2026")
+
+13 fotos do dono (iPhone, 28 a 30/11) analisadas; 11 produtos com preço confirmado pelo dono, um por vez, com a foto aberta. Fotos tratadas no padrão do site (WebP 4:5 720×900 + 480×600, sem EXIF). Dados de clientes retirados das fotos: cartões com nomes (corte ou desfoque), nome no topo do bolo, foto com rosto e ultrassons (desfoque). Publicação em duas etapas, por decisão do dono: Natal e chocolates agora; os outros 7 depois da leitura de 07/12. Exceção ao G9 autorizada pelo dono em 01/12: Natal +10,6% e Chocolates +9,2% em peso (cada card tem ~2 KB; fotos com carregamento tardio).
+
+| Data | Item | Página | Hipótese | Métrica | Avaliar em |
+|---|---|---|---|---|---|
+| 01/12/2026 | PROD-DEZ-01 · Cesta de Natal com Kalanchoe, Ursinho e Chocolate (R$ 259) (498306a) | /presentes-de-natal-canaa-dos-carajas/ | Mais presentes de Natal com preço e foto real no pico de 10 a 23/12 | `whatsapp_click` da página de Natal com o nome do produto | 10/12/2026 |
+| 01/12/2026 | PROD-DEZ-02 · Ferrero Rocher com 12 Unidades (R$ 70), com Product (80b85cc) | /revenda-chocolates-canaa/ | Item de entrada para presente e para completar cesta | `whatsapp_click` da página de chocolates | 10/12/2026 |
+| 01/12/2026 | PROD-DEZ-03 · Cestinha Coração de Natal com Ursinho e Maquiagem (R$ 129) (5adc7a4) | /presentes-de-natal-canaa-dos-carajas/ | Opção de R$ 100 a R$ 200 para amigo secreto e colegas | `whatsapp_click` da página de Natal | 10/12/2026 |
+| 01/12/2026 | PROD-DEZ-04 · Caixote com Vinho, Ferrero Collection e Castanhas (R$ 259) (35d9b8d) | /presentes-de-natal-canaa-dos-carajas/ | Presente de Natal masculino e para empresas, de ticket alto | `whatsapp_click` e conversas "EMPRESA:" | 10/12/2026 |
+| 01/12/2026 | PROD-DEZ-05 · `<lastmod>` 2026-12-01 em Natal e Chocolates e este registro | sitemap.xml, CHANGELOG-SEO.md | Recrawl das páginas alteradas | Relatório de Sitemaps sem erro | 07/12/2026 |
+
+Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Coração de Café da Manhã R$ 159 (1º card do café, é o S1), Cesta de Aniversário com Flores, Ursinho e Chocolates R$ 350, Cesta de Aniversário com Bolo Rosa e Garrafa R$ 420, Kit Revelação de Bebê a partir de R$ 189 (cestas), Buquê de Rosas na Sacola com Visor R$ 129 (artificial), Rosa Vermelha Natural no Cone com Laço Dourado R$ 57 e Rosa Única no Papel Jornal com Eucalipto R$ 49 (artificial).
