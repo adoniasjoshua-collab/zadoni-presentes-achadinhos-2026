@@ -464,3 +464,39 @@ Atualização de 24/11/2026 (tarde): o Z1 e o Z5b foram executados depois desta 
 | 24/11/2026 | SEO Z1b · versão nova do script em /cesta-de-aniversario-canaa/ e /perfumaria-cosmeticos-canaa/ (só o `?v=`, sem conteúdo) | aniversário, perfumaria | Cobrir as duas páginas que ficaram fora do Z1 | `whatsapp_click` dessas páginas | 01/12/2026 |
 | 24/11/2026 | SEO Z4b · linha "Prefere dar flores no Natal? Veja os buquês de flores." em "Continue escolhendo com carinho" | /presentes-de-natal-canaa-dos-carajas/ | Passa a intenção "buquê de flores" para a página de buquês | Impressões de "buque de flores" em /buques-canaa-dos-carajas/ | 10/12/2026 |
 | 24/11/2026 | Pastel removido do site por decisão do dono: página /combos-pastel-canaa/ (já com noindex, fora do sitemap e sem links internos), catalogo.json, combos.css, combos.js, 23 imagens em assets/optimized/combos/, miniatura links-pastel-128.webp, gerador, validador e testes de navegador do combos; regra morta do card do pastel em storefront.css. validate-ux-cro.py passa a exigir que a página não volte. 301 de /combos-pastel-canaa/ para / a criar no hPanel | /combos-pastel-canaa/ | Site focado em presentes e flores; nenhuma página de venda perde conteúdo | URL fora do índice do Google | 10/12/2026 |
+
+### 25/11/2026 · Mensagens e Natal (entradas atrasadas, registradas em 30/11/2026)
+
+Publicado em 25/11/2026 (main até 13004a3). Title, meta description e H1 das duas páginas não mudaram. O `<lastmod>` de /mensagens-para-acompanhar-presentes/ e /guias-de-presentes/ não foi atualizado naquele dia.
+
+| Data | Item | Página | Hipótese | Métrica | Avaliar em |
+|---|---|---|---|---|---|
+| 25/11/2026 | Mensagens vende localmente, só no corpo (8a4b95e): parágrafo do topo, bloco de Natal no topo, "Frases por destinatário", bloco do cartão e 5 perguntas no FAQ visível (FAQPage sem mudança) | /mensagens-para-acompanhar-presentes/ | Quem é de Canaã encontra o caminho de compra sem perder as frases que trazem as impressões nacionais | Impressões e posição nacionais (Search Console) e `whatsapp_click` da página (GA4) | 01/12 e 10/12/2026 |
+| 25/11/2026 | Quiz "Encontre o Presente Certo" sugere a página certa, com link no resumo e no texto do WhatsApp (dcc9ae3; gift-guides.js ?v=20261125-sugestao-1) | /guias-de-presentes/, /mensagens-para-acompanhar-presentes/ | A sugestão leva para a página que vende | Cliques do quiz e `whatsapp_click` | 10/12/2026 |
+| 25/11/2026 | Criador de cartão: frase → cartão → presente → WhatsApp, pedido anônimo, resumo do pedido, "Montar meu cartão" na primeira tela, os 6 mais pedidos com foto e preço, frases por ocasião (d66645f, 9a45709, 76de5b3, af6cd0e, c41b689, 6f6d5e4, c8b5d2c, 13004a3) | /mensagens-para-acompanhar-presentes/ | Quem vem buscar frase sai com um presente escolhido | Conversas com `utm_content=cartao_pedido` | 10/12/2026 |
+| 25/11/2026 | Cartão impresso (R$ 10,00) e carta "declaração longa" (R$ 15,00), sempre junto com o presente escolhido; seção "Quer uma carta escrita sob medida?" (d5dacea, b548b4c, 79eee3b, b2d5333, 4b0ed37, da94ab1) | /mensagens-para-acompanhar-presentes/ | Item adicional sobe o ticket | Conversas com `msg_cartao_impresso` e `cartas_longas` | 10/12/2026 |
+| 25/11/2026 | Capa com o Buquê de Rosas Vermelhas (R$ 197,00) e "Os mais pedidos em Canaã dos Carajás" (b95fde6, 897187f) | /mensagens-para-acompanhar-presentes/ | Produto com preço na primeira tela | `whatsapp_click` da página | 10/12/2026 |
+| 25/11/2026 | Natal N1: atalhos "Até R$ 80", "R$ 100 a R$ 200", "Acima de R$ 200" e "Para empresas" abaixo do parágrafo do H1; ids novos nas 3 faixas (9caa928). N2 e N3 recusados pelo dono | /presentes-de-natal-canaa-dos-carajas/ | A página tinha 21 telas no celular; os atalhos levam direto ao preço e às empresas | `whatsapp_click` da página de Natal | 10/12/2026 |
+
+### 27/11/2026 · Pendências da rodada Z (entradas atrasadas, registradas em 30/11/2026)
+
+C1 a C3 do prompt de 27/11 já estavam feitos e no ar desde 24/11 (Z1b 9dc6e90 e Z4b 41164f1).
+
+| Data | Item | Página | Hipótese | Métrica | Avaliar em |
+|---|---|---|---|---|---|
+| 27/11/2026 | SEO Z9 · `<lastmod>` da inicial 2026-11-04 → 2026-11-24; na rodada Z a inicial só teve a troca do `?v=` do script do WhatsApp (081eebf, local) | sitemap.xml | Data do sitemap coerente com a alteração da rodada Z | Relatório de Sitemaps sem erro | 07/12/2026 |
+| 27/11/2026 | SEO Z8 · /presentes-canaa-dos-carajas/ fora da lista de URLs do sitemap no gerador; nenhuma página nem o sitemap.xml mudam (6368dcc, local) | scripts/generate-seo-pages.mjs | Se as páginas forem geradas de novo, a duplicata não volta ao sitemap | — | — |
+| 27/11/2026 | SEO Z8 · 301 de /presentes-canaa-dos-carajas/ (e /index.html) para /presentes-canaa.html feito pelo dono no painel; conferido no ar (www e index.html em 1 salto) | servidor (painel) | Consolida a duplicata no catálogo | Impressões de /presentes-canaa.html | 10/12/2026 |
+| 27/11/2026 | SEO Z6 · ItemList/Product do Natal (Baú R$ 359, Cesta de Café com Flores R$ 398, Cestinha de Natal R$ 129) e validador ajustado, só no ramo `seo/z6-itemlist-natal` (97725ca, 07efd72); não publicado, mantido fora em 30/11 por decisão do dono | /presentes-de-natal-canaa-dos-carajas/ | — | — | Depois de 10/12/2026 |
+
+### 30/11/2026 · Rodada "Cestas e lucro" (prompt master de dezembro), FASE 1
+
+Aprovados pelo dono: S4, S6 (parcial) e S8. Adiados para depois de 07/12/2026: S1 (Cesta Coração R$ 149), S2 (ordem da inicial), S3 (nota do Google nas páginas de cesta), S5 (combo buquê + cesta), a linha de empresas em /cestas-de-presente-canaa/ e o Z6. O trabalho já feito de S2, S3, S5 e da linha de empresas está guardado no ramo local `adiado/cestas-e-lucro-30nov`, fora da main. S7 já atendido (18 páginas com o script na mesma versão). Guardas conferidos: title, meta description, H1, canonical, ids e H2 iguais; "floricultura" na inicial = 4 e na floricultura = 7 (não mexidas); /links +4,9% e Natal +0,0% em peso.
+
+| Data | Item | Página | Hipótese | Métrica | Avaliar em |
+|---|---|---|---|---|---|
+| 30/11/2026 | SEO S4 · /links de dezembro, sem preço: destaque "🎄 Cestas e presentes de Natal" (banner que já existe na página de Natal) › Cesta de aniversário › Cesta de café › Cestas para empresas (WhatsApp "EMPRESA: Olá! Quero um orçamento de cestas de Natal.") › Buquês naturais › demais; validate-linkpage.mjs atualizado (f30f873) | /links/ | O /links converte 25%: no topo, o que dá mais lucro na temporada (Natal e corporativo) | `whatsapp_click` e `bio_click_link` no /links; conversas que começam com "EMPRESA:" | 07/12/2026 |
+| 30/11/2026 | SEO S6 (parcial) · só o texto pré-preenchido do WhatsApp de empresas da página de Natal passa a começar com "EMPRESA:" (c331316); /cestas-de-presente-canaa/ não mexida | /presentes-de-natal-canaa-dos-carajas/ | Pedido corporativo identificado já na primeira mensagem | Conversas que começam com "EMPRESA:" | 10/12/2026 |
+| 30/11/2026 | SEO S8 · `<lastmod>` 2026-11-30 só na página de Natal (a única do sitemap alterada nesta rodada; o /links não está no sitemap) e este registro | sitemap.xml, CHANGELOG-SEO.md | Recrawl da página alterada | Relatório de Sitemaps sem erro | 07/12/2026 |
+
+**Agenda:** em **26/12/2026** o /links volta ao destaque de aniversário (Cesta de aniversário em destaque › café › buquês naturais, a ordem de 17/11), e o `validate-linkpage.mjs` volta à regra de 17/11. O atalho "Cestas para empresas" sai ou desce, conforme decisão do dono.
