@@ -536,3 +536,5 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 08/12 · .htaccess mínimo: UTF-8 nos .txt e bloqueio de .md e .tmp- no site (exceção à G8 aprovada pelo dono) · conferir após o deploy
 
 08/12 · .htaccess: AddCharset trocado por AddType nos .txt (a Hostinger ignorou o AddCharset; bloqueio de .md e .tmp- conferido no ar) · conferir após o deploy
+
+08/12 · /llms.txt com marca UTF-8 (BOM) no início, texto sem mudança: a Hostinger também ignorou o AddType e os acentos saíam errados no navegador · conferir após o deploy
