@@ -525,4 +525,6 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 
 08/12 · bloco Zadoni em resumo (AEO) · hipótese: IAs e buscas citam horário, preço e entrega · avaliar em 22/12
 
-08/12 · cartão impresso de R$ 10 para R$ 5 em /mensagens-para-acompanhar-presentes/ (textos, FAQ e pedido do WhatsApp), por decisão do dono · a taxa de entrega continua R$ 10 e a carta longa R$ 15 · avaliar em 22/12
+08/12 · cartão impresso de R$ 10 para R$ 5 em /mensagens-para-acompanhar-presentes/ (textos, FAQ e pedido do WhatsApp), por decisão do dono · a taxa de entrega continua R$ 10 · avaliar em 22/12
+
+08/12 · carta longa de R$ 15 para R$ 10 em /mensagens-para-acompanhar-presentes/, por decisão do dono · "Carta personalizada" também a R$ 10 no cadastro monte-sua-cesta/js/produtos.js (antes R$ 18), que nenhuma página carrega · avaliar em 22/12
