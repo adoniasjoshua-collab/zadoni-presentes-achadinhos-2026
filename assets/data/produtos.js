@@ -19,7 +19,7 @@ const adicionaisBuques = [
   {
     id: "cartao-personalizado",
     nome: "Cartão personalizado - 1 unidade",
-    preco: 15.00,
+    preco: 10.00,
     observacao: "Mensagem enviada pelo cliente no WhatsApp",
     imagem: "monte-sua-cesta/assets/produtos/carta-personalizada.webp"
   },
@@ -102,7 +102,7 @@ const adicionaisCestas = [
   {
     id: "cartao-personalizado-cesta",
     nome: "Cartão personalizado - 1 unidade",
-    preco: 15.00,
+    preco: 10.00,
     observacao: "Mensagem enviada pelo cliente no WhatsApp",
     imagem: "monte-sua-cesta/assets/produtos/carta-personalizada.webp"
   },
@@ -724,7 +724,7 @@ const produtosLocais = [
     nome: "Cartão personalizado - 1 unidade",
     categoria: "Adicionais",
     descricao: "Cartão impresso ou escrito à mão com a mensagem enviada pelo cliente.",
-    preco: 15.00,
+    preco: 10.00,
     imagem: "monte-sua-cesta/assets/produtos/carta-personalizada.webp",
     destaque: false,
     observacaoPreco: "A mensagem é enviada pelo cliente durante o atendimento no WhatsApp.",
