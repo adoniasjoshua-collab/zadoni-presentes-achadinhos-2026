@@ -532,3 +532,5 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 08/12 · "Cartão personalizado" de R$ 15 para R$ 10 em /presentes-canaa.html (card, pedido do WhatsApp e Product) e no cadastro assets/data/produtos.js, por decisão do dono · avaliar em 22/12
 
 08/12 · criado /llms.txt (AEO) · hipótese: IAs passam a citar dados corretos da loja · avaliar em 22/12
+
+08/12 · .htaccess mínimo: UTF-8 nos .txt e bloqueio de .md e .tmp- no site (exceção à G8 aprovada pelo dono) · conferir após o deploy
