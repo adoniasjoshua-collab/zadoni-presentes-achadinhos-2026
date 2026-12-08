@@ -520,3 +520,7 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 | Data | Item | Página | Hipótese | Métrica | Avaliar em |
 |---|---|---|---|---|---|
 | 01/12/2026 | Capa (og:image) trocada no mesmo arquivo `og-home-presentes-1200x630.jpg`: painel da marca com "Floricultura e Presentes" + 3 fotos reais lado a lado (Cesta de Café da Manhã com Flores e Chocolates, Cesta de Aniversário com Girassóis, Ursinho e Balão, Buquê de rosas naturais), com o nome de cada linha e "Embalagem de presente inclusa · Peça pelo WhatsApp". `?v=20261201` em og:image e twitter:image; og/twitter:image:alt descrevem a capa nova. Title, meta description, H1 e og:description sem mudança | / | Quem recebe o link no WhatsApp vê primeiro as duas cestas (as que mais dão lucro) na miniatura quadrada, sem perder a flor, que traz a busca | Cliques do link da inicial vindos de WhatsApp/Instagram (GA4, origem) e `whatsapp_click` da inicial | 10/12/2026 |
+
+### 08/12/2026 · Respostas rápidas na inicial (/)
+
+08/12 · bloco Zadoni em resumo (AEO) · hipótese: IAs e buscas citam horário, preço e entrega · avaliar em 22/12
