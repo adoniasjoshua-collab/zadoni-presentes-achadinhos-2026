@@ -534,3 +534,5 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 08/12 · criado /llms.txt (AEO) · hipótese: IAs passam a citar dados corretos da loja · avaliar em 22/12
 
 08/12 · .htaccess mínimo: UTF-8 nos .txt e bloqueio de .md e .tmp- no site (exceção à G8 aprovada pelo dono) · conferir após o deploy
+
+08/12 · .htaccess: AddCharset trocado por AddType nos .txt (a Hostinger ignorou o AddCharset; bloqueio de .md e .tmp- conferido no ar) · conferir após o deploy
