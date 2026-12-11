@@ -542,3 +542,7 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 ### 10/12/2026 · Cesta Coração no site (/cesta-cafe-da-manha-canaa/)
 
 10/12 · card "Cesta Coração de Café da Manhã · R$ 170" (rosa inclusa) como 1º item de "Novidades", com foto real (WebP 720 e 480 px), selo "Mais pedida", ocasiões, cartão + R$ 5, entrega R$ 10, WhatsApp com nome e preço e Product no JSON-LD (seller #localbusiness) · hipótese: o produto mais vendido nos anúncios e no Perfil passa a existir no site e cria degrau entre R$ 100 e R$ 227 · métrica: whatsapp_click na página (0 em 30 dias até 09/12) e conversas "Cesta Coração" · zona protegida intacta, página +4,8% · avaliar em 24/12
+
+### 10/12/2026 · Preço fixo nos buquês artificiais (/buques-canaa-dos-carajas/)
+
+10/12 · 5 buquês perfumados (Girassóis Preto e Dourado, Rosas Vermelhas e Brancas, Rosas Branco e Dourado, Rosas Vermelhas e Amarelas, Rosas Misto) e o Buquê Artificial Rosas e Peônias Marsala passam de "sob consulta" para **R$ 97** (decisão do dono), com adicionais sugeridos (Ferrero Rocher + R$ 39, cartão a partir de R$ 5), entrega R$ 10, botão "Pedir pelo WhatsApp por R$ 97" e Product no JSON-LD · Marsala também atualizado em /floricultura, /presentes-canaa.html e assets/data/produtos.js (preço igual em todo o site) · hipótese: buquê artificial (27% do lucro, margem ~56–68%) com preço claro converte mais e passa a ser citado por IAs · métrica: whatsapp_click em /buques (3 em 14 dias até 09/12) · zona protegida intacta; /buques +3,9% · avaliar em 24/12
