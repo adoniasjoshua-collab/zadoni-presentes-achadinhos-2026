@@ -546,3 +546,7 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 ### 10/12/2026 · Preço fixo nos buquês artificiais (/buques-canaa-dos-carajas/)
 
 10/12 · 5 buquês perfumados (Girassóis Preto e Dourado, Rosas Vermelhas e Brancas, Rosas Branco e Dourado, Rosas Vermelhas e Amarelas, Rosas Misto) e o Buquê Artificial Rosas e Peônias Marsala passam de "sob consulta" para **R$ 97** (decisão do dono), com adicionais sugeridos (Ferrero Rocher + R$ 39, cartão a partir de R$ 5), entrega R$ 10, botão "Pedir pelo WhatsApp por R$ 97" e Product no JSON-LD · Marsala também atualizado em /floricultura, /presentes-canaa.html e assets/data/produtos.js (preço igual em todo o site) · hipótese: buquê artificial (27% do lucro, margem ~56–68%) com preço claro converte mais e passa a ser citado por IAs · métrica: whatsapp_click em /buques (3 em 14 dias até 09/12) · zona protegida intacta; /buques +3,9% · avaliar em 24/12
+
+### 10/12/2026 · Preço em mais duas cestas
+
+10/12 · Cesta de Café da Manhã Premium (produto 60) passa de "sob consulta" para **R$ 297** no catálogo e em /cestas-de-presente-canaa/ (cartão, nota, mensagem do WhatsApp e produtos.js, ?v novo no catálogo); Composição masculina em tons de azul passa a mostrar **R$ 290** na galeria de cestas, com mensagem do WhatsApp com o valor (decisão do dono) · hipótese: preço visível tira a dúvida e aumenta pedidos · avaliar em 22/12
