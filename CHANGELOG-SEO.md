@@ -550,3 +550,7 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 ### 10/12/2026 · Preço em mais duas cestas
 
 10/12 · Cesta de Café da Manhã Premium (produto 60) passa de "sob consulta" para **R$ 297** no catálogo e em /cestas-de-presente-canaa/ (cartão, nota, mensagem do WhatsApp e produtos.js, ?v novo no catálogo); Composição masculina em tons de azul passa a mostrar **R$ 290** na galeria de cestas, com mensagem do WhatsApp com o valor (decisão do dono) · hipótese: preço visível tira a dúvida e aumenta pedidos · avaliar em 22/12
+
+### 10/12/2026 · Coleção de dezembro, etapa 1 (9 produtos)
+
+10/12 · fotos do dono (colecão dezembro 26) no fim da grade Novidades, com preço, WhatsApp com valor e Product/Offer (exceto Natal): café (Cesta de Café Colonial com Frios e Pão Italiano R$ 397), aniversário (Cesta de Aniversário com Mini Bolo e Café R$ 397), cestas (Cesta de Café no Caixote com Ferrero Collection R$ 390; Cesta de Maquiagem com Pelúcia R$ 257), Natal (Cesta de Café Vermelha com Frutas e Bolo no Pote R$ 357), buquês (Buquê de Rosas Vermelhas no Papel Jornal R$ 247; Buquê de Rosas e Lírio com Ferrero Rocher R$ 167), floricultura (Buquê de Noiva com Rosas Rosa e Brancas R$ 227) e presente para namorada (Buquê de Rosas Vermelhas com Ursinho Branco R$ 297). Cada página dentro de +5%; título, description, H1, H2 e canonical sem mudança. Etapa 2 (11 produtos) em 22/12 · hipótese: mais produtos com preço nos clusters locais aumentam pedidos e cobertura de buscas (ex.: buquê de noiva em Canaã) · avaliar em 22/12
