@@ -558,3 +558,16 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 ### 11/12/2026 · Preço da Cesta Romântica com Rosas, Ursinho e Chocolates
 
 11/12 · de R$ 290 para **R$ 379** (decisão do dono) em /presentes-romanticos-canaa/: preço do card, mensagem do WhatsApp, botão e Offer no JSON-LD. Mesmo preço do Perfil do Google (corrigido no mesmo dia). Zona protegida e tamanho da página sem mudança · avaliar em 24/12
+
+### 11/12/2026 · Página de Natal: reorganização de UX (aprovada pelo dono)
+
+11/12 · /presentes-de-natal-canaa-dos-carajas/ · base: análise SITE_NATAL_ANALISE_UX_11DEZ2026 (9 sessões e 0 whatsapp_click em 30 dias; 25,6 telas no celular)
+- Topo: imagem ilustrativa (casal) trocada por montagem com 3 fotos reais (banner-natal-2026-zadoni-real-*.webp/jpg); alt e legenda verdadeiros; linha "Entrega em Canaã dos Carajás (R$ 10) ou retirada na loja. Encomende com antecedência…" no lugar de "Presentes por encomenda e retirada agendada…". og:image sem mudança.
+- Novidades: Cesta Coração (R$ 170, "Mais pedida") entra em 1º; depois os campeões (Ferrero e Pringles R$ 349, Café Vermelha R$ 357, Kalanchoe e Ursinho R$ 259) e o resto do menor para o maior preço. 2 colunas no celular (CSS só desta página), descrição em 3 linhas.
+- Ordem das seções: faixas de preço e "impressionar" sobem; "Empresas" vai para logo depois delas; "Ideias de Natal" desce para o fim.
+- Tirados: frase de entrega repetida em cada card (fica 1 vez no topo da seção) e "embalagem inclusa" (dono: não é verdade).
+- Guardas: title, description, H1, H2, canonical e ids sem mudança (só 1 id novo, do card da Cesta Coração); JSON-LD válido; HTML +3,3%.
+- Celular: 25,6 → 17,8 telas; faixas de preço da tela 14,7 → 5,8; empresas 24,6 → 12.
+- Pendentes com o dono: prazo de Natal, Box Coração "entrega incluída", Buquê Rubi (R$ 80–120 × R$ 97), Cesta Masculina Azul (R$ 169,90 × R$ 290).
+- Métrica: whatsapp_click da página (0 em 30 dias até 10/12) · avaliar em 18/12 e 26/12.
+
