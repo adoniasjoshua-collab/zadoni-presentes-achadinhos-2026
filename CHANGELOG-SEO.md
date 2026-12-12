@@ -571,3 +571,12 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 - Pendentes com o dono: prazo de Natal, Box Coração "entrega incluída", Buquê Rubi (R$ 80–120 × R$ 97), Cesta Masculina Azul (R$ 169,90 × R$ 290).
 - Métrica: whatsapp_click da página (0 em 30 dias até 10/12) · avaliar em 18/12 e 26/12.
 
+### 11/12/2026 · Página inicial: avaliações reais do Google (aprovado pelo dono)
+
+11/12 · / · dentro da seção "Entregas reais em Canaã dos Carajás", antes da galeria "Quem recebe, contou!"
+- Novo bloco "O que dizem no Google" (h3): selo "⭐ 5,0 no Google · mais de 90 avaliações" (94 em 11/12) + 6 trechos fiéis de avaliações reais de 5 estrelas com nome como no Google, mês e produto (Jandyla Alencar, Tatiane Araújo Pereira, Anne Priscila, Edilsom Belo Souza da Silva, Eva Amaral, Alan Loredo) + botões "Ver todas as avaliações no Google" (place_id) e "Já comprou? Avalie a Zadoni" (writereview).
+- Retiradas da galeria 3 artes de depoimento sem avaliação correspondente no Google: Larissa Mendonça, Camila Souza, Renata Oliveira (arquivos de imagem mantidos no repositório).
+- Sem marcação Review/AggregateRating (Google não mostra estrelas de avaliações "autopromocionais" de LocalBusiness). CSS pequeno inline, escopo .av-google.
+- Guardas: title, description, H1, H2, canonical, JSON-LD e ids iguais (1 id novo: av-google-title); "floricultura" 17 → 17; HTML +2,0%.
+- Atualizar o bloco 1x por mês com avaliações novas. Métrica: whatsapp_click da inicial (30 dias) · avaliar em 26/12.
+
