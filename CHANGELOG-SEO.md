@@ -580,3 +580,12 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 - Guardas: title, description, H1, H2, canonical, JSON-LD e ids iguais (1 id novo: av-google-title); "floricultura" 17 → 17; HTML +2,0%.
 - Atualizar o bloco 1x por mês com avaliações novas. Métrica: whatsapp_click da inicial (30 dias) · avaliar em 26/12.
 
+### 11/12/2026 · Contagem regressiva das encomendas de Natal (aprovado pelo dono: "até o dia 23")
+
+- Novo assets/js/natal-countdown.js (defer, ~1,5 KB): conta até 23/12/2026 23h30 (fechamento), mostra "faltam X dias e Yh", some sozinho depois do prazo; o CSS vem do próprio script. Sem JS fica o texto fixo "🎄 Encomendas de Natal até 23/12".
+- Inicial: faixa no topo do main levando para /presentes-de-natal-canaa-dos-carajas/ (+0,7%).
+- /links/: aviso antes de "Os mais pedidos" (data-bio-link="natal_contagem") e foto do destaque de Natal trocada da ilustração pela montagem real (banner-natal-2026-zadoni-real) (+2,9%).
+- Natal: linha do topo passa a dizer "Encomende até 23/12…" + aviso com a contagem (+0,3%).
+- Guardas: title, description, H1, H2, canonical, ids e JSON-LD iguais nas 3 páginas. Não aplicado em buquês e cesta de café (vendem o ano todo).
+- **Remover em 26/12** os elementos [data-natal-countdown] e as tags do script.
+
