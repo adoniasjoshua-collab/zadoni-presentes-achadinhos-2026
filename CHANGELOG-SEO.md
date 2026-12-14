@@ -589,3 +589,11 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 - Guardas: title, description, H1, H2, canonical, ids e JSON-LD iguais nas 3 páginas. Não aplicado em buquês e cesta de café (vendem o ano todo).
 - **Remover em 26/12** os elementos [data-natal-countdown] e as tags do script.
 
+
+## 14/12/2026 · Remoção de "embalagem inclusa" (informação incorreta)
+- 13 páginas: a promessa "embalagem (de/para presente) inclusa" saiu do texto, do schema JSON-LD (Product e FAQPage) e, por exceção aprovada pelo dono, das meta descriptions (description, og e twitter). Só a frase saiu; o resto do texto ficou igual.
+- FAQs "A embalagem para presente está inclusa?", "O buquê já vai embalado para presente?" e "O perfume já vai embalado para presente?" removidas (HTML e JSON-LD).
+- Inclui a mudança do PR #6 (Cesta Romântica: rosas naturais ou artificiais), para evitar conflito.
+- Guardas: title, H1, H2, canonical e ids iguais. Páginas encolheram de 0,1% a 1%. JSON-LD válido nas 13 páginas.
+- Pendente (protegido até 15/01): H2 "Perfume para presente com embalagem inclusa" na perfumaria.
+- Acompanhar: o resumo de /mensagens-para-acompanhar-presentes/ e da inicial na busca do Google e do Bing sem a frase (7 a 14 dias depois da publicação).
