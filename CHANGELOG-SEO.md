@@ -27,6 +27,7 @@ Cada linha diz o que mudou, qual número acompanhar no Search Console e quando a
 | 30/09/2026 | /cestas-de-presente-canaa/ | 5 perguntas novas no FAQ (taxa de R$ 10, embalagem, pagamento, cartão, horário) | Mesma métrica da linha de title desta página | ver linha do title | 28/10/2026 |
 | 30/09/2026 | /cesta-cafe-da-manha-canaa/ | 4 perguntas novas no FAQ (taxa de R$ 10, embalagem, pagamento, cartão). Title e description preservados | CTR e impressões | 5 cliques, 120 impressões, CTR 4,2%, posição 6,0 | 28/10/2026 |
 | 30/09/2026 | /perfumaria-cosmeticos-canaa/ | Title "Perfumes Nacionais e Importados em Canaã dos Carajás" (52) e nova description (151), com foco em perfumes nacionais e importados de várias marcas, embalagem inclusa e endereço de retirada | CTR da página | 1 clique, 56 impressões, CTR 1,8%, posição 7,2 | 28/10/2026 |
+| 15/12/2026 | /cesta-cafe-da-manha-canaa/ | Novo card no topo da galeria "Novas cestas": Combo Café da Manhã com Buquê de 3 Rosas Naturais, R$ 480 (foto do Perfil do Google). Âncora #combo-cafe-buque-3-rosas, schema Product com preço 480,00, imagem 720x900 webp. Nenhum title, H1, H2, canonical ou id existente alterado. Sitemap: lastmod 15/12 | Cliques no WhatsApp desta página e pedidos com utm_campaign=perfil_empresa | 0 cliques no WhatsApp em 10 sessões da página (26/11 a 09/12) | 12/01/2027 |
 
 ## Publicado antes desta rodada, no mesmo dia
 
