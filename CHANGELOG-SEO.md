@@ -600,3 +600,10 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 - Guardas: title, H1, H2, canonical e ids iguais. Páginas encolheram de 0,1% a 1%. JSON-LD válido nas 13 páginas.
 - Pendente (protegido até 15/01): H2 "Perfume para presente com embalagem inclusa" na perfumaria.
 - Acompanhar: o resumo de /mensagens-para-acompanhar-presentes/ e da inicial na busca do Google e do Bing sem a frase (7 a 14 dias depois da publicação).
+
+## 15/12/2026 · Cesta de Café da Manhã com Frutas: R$ 227 → R$ 229
+- Página /cesta-cafe-da-manha-canaa/: preço do card "Cesta de Café da Manhã com Frutas" de R$ 227,00 para R$ 229,00 (card, botão do WhatsApp com o valor na mensagem e Product/Offer no JSON-LD). Mesmo preço do Perfil da Empresa (ficha duplicada de R$ 390 excluída).
+- Guardas: title, meta description, H1, H2, canonical e ids iguais. Página +0,0%.
+- Mudança de preço, não de texto: a Cesta Café da Manhã Especial (R$ 227, outro produto) não foi alterada.
+- Hipótese: preço único entre site, Perfil e WhatsApp evita divergência na venda.
+- Métrica: whatsapp_click desta cesta e conversas "Cesta de Café da Manhã com Frutas". Avaliar em 12/01/2027.
