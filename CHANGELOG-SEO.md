@@ -6,6 +6,7 @@ Cada linha diz o que mudou, qual número acompanhar no Search Console e quando a
 
 | Data | Página | O que mudou | Métrica a acompanhar | Linha de base (28 dias até 29/09) | Avaliar em |
 |---|---|---|---|---|---|
+| 15/12/2026 | /presentes-romanticos-canaa/ | Novo produto na galeria de novidades: Caixa Quer Namorar Comigo com Chocolates, R$ 149,00, com foto própria (4:5) e botão WhatsApp com mensagem pronta. Title, description, H1, H2 e canonical preservados; crescimento da página 3,1% | Impressões e cliques da página, buscas por 'caixa quer namorar comigo' | 0 (produto novo) | 12/01/2027 |
 | 30/09/2026 | Todas as páginas locais | Endereço completo (Rua Asdrúbal Bentes, 453 - Centro, CEP 68350-067) no schema LocalBusiness e nos rodapés, com link "Como chegar" | Impressões das buscas "perto de mim" e "floricultura canaa dos carajas" | "floricultura canaa dos carajas": 320 impressões, posição 4,7 | 28/10/2026 |
 | 30/09/2026 | / (inicial) | Title "Floricultura e Presentes em Canaã dos Carajás \| Zadoni" (54), antes "Zadoni \| Loja de Presentes e Floricultura em Canaã", e nova description (144) com endereço | CTR da inicial; quem aparece para "floricultura canaa dos carajas" (inicial ou página de floricultura) | 38 cliques, 790 impressões, CTR 4,8%, posição 5,1 | 28/10/2026 |
 | 30/09/2026 | /floricultura-canaa-dos-carajas/ | Title "Floricultura em Canaã dos Carajás \| Buquês com Entrega" (54) e nova description (146) | CTR da página | 19 cliques, 919 impressões, CTR 2,1%, posição 5,5 | 28/10/2026 |
