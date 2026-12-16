@@ -612,3 +612,10 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 - Foto da capa trocada pelo combo cesta de café + buquê de 3 rosas (foto real de 15/12, recorte 4:3 com os dois produtos inteiros), em webp 1200 e 800 com srcset. Alt novo.
 - Moldura preenchida sem faixas: classe `hero-landscape` (aspect-ratio 4/3, object-fit cover) em category-heroes.css, usada só nesta página.
 - Guardas: title, meta, H1, H2, canonical e ids iguais. Página +0,34%. Conferida em 1253 px e 390 px.
+
+## 16/12/2026 · Inicial: destaque da cesta de café da manhã
+- Bloco novo logo abaixo do topo, antes de "O que você procura?": Cesta Coração de Café da Manhã R$ 170 e Combo Café + Buquê de 3 Rosas R$ 480, com foto 4:3, preço e botão do WhatsApp com produto e preço na mensagem ("Vi no site"). Link "Ver todos os modelos" para /cesta-cafe-da-manha-canaa/. Sem novos títulos (h1/h2/h3); texto em <p>.
+- Categorias: Cesta de Café da Manhã passa a ser o 1º círculo; Kits Românticos sobe para a primeira linha; Perfumaria vai para "Ver mais opções" (o link continua na página).
+- CSS no home-gift-guides.css (?v=20261216-cafe). Imagens 600x450 webp novas em assets/img/novidades/.
+- Guardas: title, meta, H1, H2, canonical, ids e schema iguais. Página +4,27%. Conferida em 1253 px e 390 px.
+- Medir em 7 dias: whatsapp_click com link_text "Cesta Coração de Café da Manhã" e "Combo Café + Buquê de 3 Rosas" na página /.
