@@ -607,3 +607,8 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 - Mudança de preço, não de texto: a Cesta Café da Manhã Especial (R$ 227, outro produto) não foi alterada.
 - Hipótese: preço único entre site, Perfil e WhatsApp evita divergência na venda.
 - Métrica: whatsapp_click desta cesta e conversas "Cesta de Café da Manhã com Frutas". Avaliar em 12/01/2027.
+
+## 16/12/2026 · Capa nova em /cesta-cafe-da-manha-canaa/
+- Foto da capa trocada pelo combo cesta de café + buquê de 3 rosas (foto real de 15/12, recorte 4:3 com os dois produtos inteiros), em webp 1200 e 800 com srcset. Alt novo.
+- Moldura preenchida sem faixas: classe `hero-landscape` (aspect-ratio 4/3, object-fit cover) em category-heroes.css, usada só nesta página.
+- Guardas: title, meta, H1, H2, canonical e ids iguais. Página +0,34%. Conferida em 1253 px e 390 px.
