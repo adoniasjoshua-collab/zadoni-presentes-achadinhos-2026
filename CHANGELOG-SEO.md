@@ -607,3 +607,14 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 - Mudança de preço, não de texto: a Cesta Café da Manhã Especial (R$ 227, outro produto) não foi alterada.
 - Hipótese: preço único entre site, Perfil e WhatsApp evita divergência na venda.
 - Métrica: whatsapp_click desta cesta e conversas "Cesta de Café da Manhã com Frutas". Avaliar em 12/01/2027.
+
+## 15/12/2026 · Cesta de Aniversário com Ursinho e Bolo: R$ 350 → R$ 379
+
+- Preço igualado ao Perfil do Google (R$ 379), regra "escolha o preço maior".
+- Atualizados: card da página de aniversário (texto, botão do WhatsApp, mensagem e dado estruturado JSON-LD) e as 3 referências da página de mensagens para cartão (lista e seletor).
+- Não alterados: id, title, meta description, H1, H2 e canonical. Crescimento de conteúdo: 0
+## 15/12/2026 · Cesta de Aniversário com Ursinho e Bolo: R$ 350 → R$ 379
+
+- Preço igualado ao Perfil do Google (R$ 379), regra "escolha o preço maior".
+- Atualizados: card da página de aniversário (texto, botão do WhatsApp, mensagem e dado estruturado JSON-LD) e as 3 referências da página de mensagens para cartão (lista e seletor).
+- Não alterados: id, title, meta description, H1, H2 e canonical. Crescimento de conteúdo: 0%.
