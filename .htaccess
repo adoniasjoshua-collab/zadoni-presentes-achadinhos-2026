@@ -1,3 +1,10 @@
 AddType 'text/plain; charset=utf-8' .txt
 RedirectMatch 404 \.md$
 RedirectMatch 404 ^/\.tmp-
+
+# Agentes de IA: as páginas anunciam o resumo do site para IAs (RFC 8288)
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header append Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  </FilesMatch>
+</IfModule>

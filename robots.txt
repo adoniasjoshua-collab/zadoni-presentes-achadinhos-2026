@@ -1,4 +1,7 @@
+# Content Signals (contentsignals.org): search = índice de busca; ai-input = usar o conteúdo em respostas de IA;
+# ai-train = treinar modelos de IA. A Zadoni quer ser encontrada e recomendada por buscadores e assistentes.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://zadonipresentes.com.br/sitemap.xml
