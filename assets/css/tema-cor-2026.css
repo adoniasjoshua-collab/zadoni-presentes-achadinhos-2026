@@ -31,7 +31,7 @@ header {
   box-shadow: 0 2px 0 var(--z-ouro), 0 8px 24px rgba(63, 21, 48, .25);
 }
 
-/* Faixa "Precisa de ajuda": champanhe, links em pílula e uma linha no celular */
+/* Faixa "Precisa de ajuda": champanhe, links em pílula; no celular os botões quebram linha */
 .journey-help {
   background: linear-gradient(90deg, var(--z-ouro-claro), #fff6ea 50%, var(--z-rosa-claro));
   border-bottom: 1px solid #f3e2c4;
@@ -48,10 +48,10 @@ header {
 }
 .journey-help a:hover { background: #fff; border-color: var(--z-rosa); }
 @media (max-width: 480px) {
-  .journey-help { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; gap: 8px; padding: 10px 16px; scrollbar-width: none; }
-  .journey-help::-webkit-scrollbar { display: none; }
-  .journey-help span { width: auto; flex: 0 0 auto; font-size: 13px; }
-  .journey-help a { flex: 0 0 auto; white-space: nowrap; min-height: 40px; }
+  /* celular: os 3 botões ficam visíveis (antes só o 1º aparecia e o resto ficava escondido à direita) */
+  .journey-help { flex-wrap: wrap; overflow: visible; justify-content: center; gap: 6px; padding: 8px 12px; }
+  .journey-help span { display: none; }
+  .journey-help a { flex: 0 0 auto; white-space: nowrap; min-height: 36px; padding: 0 12px; font-size: 13px; }
 }
 
 /* Topos das páginas: gradiente blush e dourado no lugar do rosa chapado */
@@ -138,3 +138,16 @@ header {
 /* Rodapé vinho com títulos dourados */
 footer { background: linear-gradient(160deg, var(--z-vinho-escuro) 0%, var(--z-vinho) 100%); }
 footer h2, footer h3 { color: var(--z-ouro); }
+
+/* Faixa de aviso logo abaixo do topo (ex.: "Cestas e buquês com entrega em Canaã") */
+.natal-contagem--faixa {
+  display: block;
+  padding: 8px 16px;
+  text-align: center;
+  background: #fff;
+  border-bottom: 1px solid #f3e2c4;
+  color: var(--z-vinho);
+  font: 500 14px/1.4 system-ui, sans-serif;
+  text-decoration: none;
+}
+.natal-contagem--faixa span { text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
