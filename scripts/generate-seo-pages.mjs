@@ -1311,7 +1311,7 @@ const pageConfigs = [
     productsTitle: "Base de orçamento para cesta de café",
     productsIntro: "Use esta opção como ponto de partida para o atendimento. O valor exibido é inicial; a composição final é montada a partir do modelo escolhido na galeria, dos itens disponíveis e da personalização desejada.",
     galleryTitle: "Escolha um modelo de inspiração",
-    galleryIntro: "Em destaque: Cestinha de Café na Caixa por R$ 100,00. Para os demais modelos, consulte montagens Básicas a partir de R$ 189, Intermediárias a partir de R$ 270 ou Premium a partir de R$ 300.",
+    galleryIntro: "Em destaque: Cestinha de Café na Caixa por R$ 100,00. Para os demais modelos, consulte montagens Básicas a partir de R$ 189, Intermediárias a partir de R$ 270 ou Premium a partir de R$ 297.",
     galleryItemNote: "A foto é uma referência visual. Itens, marcas e acabamento são adaptados à faixa e à disponibilidade.",
     galleryCtaLabel: "Quero esta cesta",
     galleryBudgetTiers: BASKET_BUDGET_TIERS,
@@ -1344,7 +1344,7 @@ const pageConfigs = [
     }),
     faqs: [
       { q: "O que pode acompanhar a cesta de café da manhã?", a: "A composição varia conforme o modelo escolhido e a disponibilidade dos itens. Consulte pelo WhatsApp para conhecer as opções atuais." },
-      { q: "Quais são as faixas de montagem?", a: "Cada modelo pode ser solicitado nas versões Básica a partir de R$ 189, Intermediária a partir de R$ 270 ou Premium a partir de R$ 300. A composição e o valor final são confirmados pelo WhatsApp." },
+      { q: "Quais são as faixas de montagem?", a: "Cada modelo pode ser solicitado nas versões Básica a partir de R$ 189, Intermediária a partir de R$ 270 ou Premium a partir de R$ 297. A composição e o valor final são confirmados pelo WhatsApp." },
       { q: "É possível personalizar a cesta?", a: "A possibilidade de personalização depende do modelo e dos itens disponíveis. Os detalhes podem ser definidos durante o atendimento." },
       { q: "Como consultar preço e disponibilidade?", a: "Entre em contato pelo WhatsApp informando a data, a ocasião e o tipo de cesta desejada." }
     ]
