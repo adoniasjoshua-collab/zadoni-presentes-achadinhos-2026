@@ -25,10 +25,6 @@
         {
           question: "Os preços e a disponibilidade são garantidos?",
           answer: "Não. Preços, estoque, frete, prazo e condições podem mudar e devem ser confirmados diretamente na loja parceira antes da compra."
-        },
-        {
-          question: "A Zadoni pode receber comissão pelos links?",
-          answer: "Alguns links podem ser de afiliados. Quando isso ocorrer, eles serão identificados e a Zadoni poderá receber uma comissão pela compra."
         }
       ]
     },
