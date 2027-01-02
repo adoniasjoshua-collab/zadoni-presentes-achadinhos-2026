@@ -634,3 +634,4 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 - Medir em 7 dias: whatsapp_click com link_text "Cesta Coração de Café da Manhã" e "Combo Café + Buquê de 3 Rosas" na página /, e visitas vindas da inicial às páginas de Natal e de presentes.
 
 | 02/01/2027 | links + buquês, floricultura, romântica, mensagens, home, sobre, llms.txt | Preço do buquê de 3 rosas naturais R$ 197 → R$ 180 (decisão do dono, rosa mais barata no fornecedor novo). Box Romântica Vinho R$ 197 mantida. /links: removida a linha "Cestas para empresas". | whatsapp_click em buques_mais_pedidos e bio buque_rosas_naturais | 25/01/2027 |
+| 02/01/2027 | sobre, mensagens, revenda-chocolates, llms.txt | Entregas das 6h às 21h30 (decisão do dono). Atendimento no WhatsApp e loja seguem 6h–23h30; horário do Google e schema não mudam. | — | — |
