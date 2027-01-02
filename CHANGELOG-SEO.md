@@ -632,3 +632,5 @@ Preparados e não publicados (entram depois de 07/12, com a etapa 2): Cesta Cora
 - Guardas: title, meta, H1, H2, canonical, ids e schema iguais. Página +4,27%. Conferida em 1253 px e 390 px.
 - Bloco com título "Cestas mais pedidas em Canaã dos Carajás" e 2 atalhos sem foto: "Cestas de Natal · a partir de R$ 97 (até 23/12)" → /presentes-de-natal-canaa-dos-carajas/ e "Cestas de presente · a partir de R$ 229" → /cestas-de-presente-canaa/. Remover o selo "até 23/12" em 26/12. Página +4,78% no total.
 - Medir em 7 dias: whatsapp_click com link_text "Cesta Coração de Café da Manhã" e "Combo Café + Buquê de 3 Rosas" na página /, e visitas vindas da inicial às páginas de Natal e de presentes.
+
+| 02/01/2027 | links + buquês, floricultura, romântica, mensagens, home, sobre, llms.txt | Preço do buquê de 3 rosas naturais R$ 197 → R$ 180 (decisão do dono, rosa mais barata no fornecedor novo). Box Romântica Vinho R$ 197 mantida. /links: removida a linha "Cestas para empresas". | whatsapp_click em buques_mais_pedidos e bio buque_rosas_naturais | 25/01/2027 |
